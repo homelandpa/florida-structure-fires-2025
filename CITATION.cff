@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Florida structure fires by county, 2025"
+authors:
+  - name: "Homeland Public Adjusters"
+    website: "https://homelandpa.com/"
+date-released: "2026-12-08"
+url: "https://homelandpa.com/insights/florida-house-fires-by-county-statistics/"
+license: CC-BY-4.0
+keywords:
+  - Florida
+  - structure fires
+  - house fires
+  - fire statistics
+  - county
+abstract: >-
+  Structure fires reported by fire departments in the 20 Florida counties with the highest counts in 2025,
+  compiled from the Florida State Fire Marshal's Florida Fires 2025 Annual Report (county table, pages 20-21).
